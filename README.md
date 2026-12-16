@@ -1,4 +1,4 @@
-# Cytosol — MBoC training ground
+# Cytosol: a Molecular Biology of the Cell training ground
 
 A single-page study platform for the MSc *Molecular Biology of the Cell* resit (6 January 2027),
 covering all twenty-one lecture topics across the three weeks of the course.
